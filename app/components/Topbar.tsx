@@ -1,0 +1,1 @@
+export function Topbar(){return(<div className="topbar"><div className="tb-left"><span className="tb-title">Attorney Tracker</span><span className="tb-sep"/><span className="tb-path">database / all-attorneys</span></div><div className="tb-right"><span className="tb-badge tb-live">SYNCED</span><span className="tb-ver">Last scrape: Sep 15 2026</span></div></div>);}
